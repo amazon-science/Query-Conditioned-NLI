@@ -5,7 +5,7 @@ langchain==0.3.26
 numpy==2.3.1
 openai==1.92.3
 pandas==2.3.0
-protobuf==6.31.1
+protobuf==6.33.5
 scikit_learn==1.7.0
 tqdm==4.67.1
 transformers==4.53.0
